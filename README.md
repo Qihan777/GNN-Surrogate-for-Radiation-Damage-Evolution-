@@ -1,4 +1,4 @@
-# GNN Surrogate for SCD Cluster Dynamics
+# GNN Surrogate for SCD Cluster Dynamics (Public Version)
 
 Graph Neural Network surrogate for defect cluster concentration evolution in irradiated tungsten, trained on Stochastic Cluster Dynamics (KMC) data.
 
